@@ -10,10 +10,6 @@ Trabalho com C#, ASP.NET Core, Angular, APIs, microsserviços, mensageria e inte
 - Estudos de arquitetura, integração e nuvem
 - Projetos pequenos e terminados, feitos para aprender e compartilhar
 
-## Transparência
-
-Uso IA como ferramenta de trabalho e estudo no dia a dia, como Copilot e Claude. Todo código publicado aqui é revisado e aprovado por mim antes de ir ao ar.
-
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/levinatanaelsilva
