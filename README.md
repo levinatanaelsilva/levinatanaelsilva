@@ -1,6 +1,6 @@
 # Levi Natanael
 
-Desenvolvedor Full Stack .NET Sênior, com mais de 13 anos no ecossistema .NET.
+Desenvolvedor Full Stack .NET Sênior, na área de desenvolvimento desde 2007.
 
 Trabalho com C#, ASP.NET Core, Angular, APIs, microsserviços, mensageria e integrações entre sistemas, incluindo ERP, bancos de dados relacionais e serviços em nuvem.
 
